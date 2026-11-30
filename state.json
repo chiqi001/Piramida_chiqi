@@ -3,7 +3,7 @@
   "long": true
  },
  "11BIT (11B)": {
-  "long": false
+  "long": true
  },
  "3RGAMES (3RG)": {
   "long": true
@@ -69,7 +69,7 @@
  },
  "ASBIS (ASB)": {},
  "ASMGROUP (ASM)": {
-  "long": false
+  "long": true
  },
  "ASSECOBS (ABS)": {},
  "ASSECOPOL (ACP)": {
@@ -94,7 +94,7 @@
   "long": true
  },
  "ATREM (ATR)": {
-  "long": false
+  "long": true
  },
  "AUTOPARTN (APR)": {},
  "BBIDEV (BBD)": {
@@ -118,7 +118,7 @@
   "long": true
  },
  "BLOOBER (BLO)": {
-  "long": false
+  "long": true
  },
  "BNPPPL (BNP)": {},
  "BOGDANKA (LWB)": {
@@ -181,7 +181,7 @@
   "long": false
  },
  "COGNOR (COG)": {
-  "long": false
+  "long": true
  },
  "COLUMBUS (CLC)": {
   "long": false
@@ -313,7 +313,7 @@
   "long": true
  },
  "GREENX (GRX)": {
-  "long": false
+  "long": true
  },
  "GRODNO (GRN)": {
   "long": true
@@ -370,7 +370,11 @@
   "long": true
  },
  "INTERCARS (CAR)": {},
- "INTROL (INL)": {},
+ "INTROL (INL)": {
+  "last_long": "2026-11-30 00:00",
+  "long": false,
+  "tf": "D1"
+ },
  "IPOPEMA (IPE)": {},
  "IZOLACJA (IZO)": {},
  "IZOSTAL (IZS)": {},
@@ -424,7 +428,7 @@
  },
  "LUBAWA (LBW)": {
   "last_long": "2026-11-26 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "MABION (MAB)": {
@@ -456,7 +460,7 @@
   "long": false
  },
  "MEDINICE (ICE)": {
-  "long": false
+  "long": true
  },
  "MENNICA (MNC)": {
   "long": true
@@ -500,7 +504,7 @@
  },
  "MOSTALZAB (MSZ)": {
   "last_long": "2026-11-26 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "MOVIEGAMES (MOV)": {},
@@ -536,7 +540,7 @@
   "long": true
  },
  "ONESANO (ONO)": {
-  "long": false
+  "long": true
  },
  "OPONEO.PL (OPN)": {
   "long": true
@@ -700,7 +704,7 @@
  "SONEL (SON)": {},
  "SPYROSOFT (SPR)": {
   "last_long": "2026-11-26 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "STALEXP (STX)": {
@@ -739,7 +743,7 @@
   "long": true
  },
  "TORPOL (TOR)": {
-  "long": false
+  "long": true
  },
  "TOYA (TOA)": {
   "long": true
@@ -828,6 +832,6 @@
   "long": true
  },
  "ZUE (ZUE)": {
-  "long": false
+  "long": true
  }
 }
