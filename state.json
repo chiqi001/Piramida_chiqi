@@ -109,7 +109,7 @@
  },
  "BIOCELTIX (BCX)": {},
  "BIOMAXIMA (BMX)": {
-  "long": false
+  "long": true
  },
  "BIOPLANET (BIP)": {
   "long": true
@@ -143,7 +143,7 @@
   "long": false
  },
  "CAPITAL (BDF)": {
-  "long": false
+  "long": true
  },
  "CAPITEA (CAP)": {
   "long": true
@@ -196,10 +196,10 @@
   "long": true
  },
  "CREOTECH (CRI)": {
-  "long": false
+  "long": true
  },
  "CRQUANTUM (CRQ)": {
-  "long": false
+  "long": true
  },
  "CYBERFLKS (CBF)": {},
  "CYFRPLSAT (CPS)": {
@@ -289,11 +289,13 @@
   "long": true
  },
  "FON (FON)": {
-  "long": true
+  "last_long": "2026-12-01 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "FOODHUB (FHB)": {},
  "FORTE (FTE)": {
-  "long": false
+  "long": true
  },
  "GAMEOPS (GOP)": {
   "long": true
@@ -302,11 +304,13 @@
   "long": true
  },
  "GENOMTEC (GMT)": {
-  "long": true
+  "last_long": "2026-12-01 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "GETIN (GTN)": {
   "last_long": "2026-11-26 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "GPW (GPW)": {
@@ -319,7 +323,7 @@
   "long": true
  },
  "GRUPAAZOTY (ATT)": {
-  "long": false
+  "long": true
  },
  "GRUPRACUJ (GPP)": {
   "long": true
@@ -332,7 +336,7 @@
   "long": true
  },
  "HELIO (HEL)": {
-  "long": false
+  "long": true
  },
  "HERKULES (HRS)": {
   "long": true
@@ -389,7 +393,7 @@
   "long": true
  },
  "KGHM (KGH)": {
-  "long": false
+  "long": true
  },
  "KINOPOL (KPL)": {
   "long": true
@@ -435,7 +439,7 @@
   "long": true
  },
  "MAKARONPL (MAK)": {
-  "long": false
+  "long": true
  },
  "MANGATA (MGT)": {
   "long": true
@@ -481,7 +485,7 @@
   "long": true
  },
  "MLPGROUP (MLG)": {
-  "long": false
+  "long": true
  },
  "MLSYSTEM (MLS)": {
   "long": true
@@ -500,7 +504,7 @@
   "long": true
  },
  "MOSTALWAR (MSW)": {
-  "long": false
+  "long": true
  },
  "MOSTALZAB (MSZ)": {
   "last_long": "2026-11-26 00:00",
@@ -588,14 +592,14 @@
   "long": true
  },
  "PHN (PHN)": {
-  "long": false
+  "long": true
  },
  "PHOTON (PEN)": {
   "long": true
  },
  "PJPMAKRUM (PJP)": {},
  "PKNORLEN (PKN)": {
-  "long": false
+  "long": true
  },
  "PKOBP (PKO)": {},
  "PLAYWAY (PLW)": {
@@ -632,7 +636,7 @@
  },
  "PZU (PZU)": {},
  "QNATECHNO (QNA)": {
-  "long": false
+  "long": true
  },
  "QUERCUS (QRS)": {},
  "RAINBOW (RBW)": {
@@ -686,7 +690,9 @@
  },
  "SFINKS (SFS)": {},
  "SILVAIR-REGS (SVRS)": {
-  "long": true
+  "last_long": "2026-12-01 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "SIMFABRIC (SIM)": {},
  "SKARBIEC (SKH)": {},
@@ -715,7 +721,7 @@
  },
  "STALPROFI (STF)": {
   "last_long": "2026-11-27 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "STAPORKOW (ZUK)": {},
@@ -801,7 +807,9 @@
   "long": true
  },
  "WITTCHEN (WTN)": {
-  "long": true
+  "last_long": "2026-12-01 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "WOODPCKR (WPR)": {
   "long": true
