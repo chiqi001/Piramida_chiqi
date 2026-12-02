@@ -10,7 +10,7 @@
  },
  "4MASS (4MS)": {},
  "ABPL (ABE)": {
-  "long": false
+  "long": true
  },
  "ACAUTOGAZ (ACG)": {
   "long": true
@@ -43,7 +43,7 @@
   "long": true
  },
  "AMREST (EAT)": {
-  "long": false
+  "long": true
  },
  "ANSWEAR (ANR)": {
   "long": true
@@ -213,7 +213,7 @@
   "long": true
  },
  "DECORA (DCR)": {
-  "long": false
+  "long": true
  },
  "DEKPOL (DEK)": {},
  "DELKO (DEL)": {
@@ -349,7 +349,9 @@
   "long": true
  },
  "IMCOMPANY (IMC)": {
-  "long": true
+  "last_long": "2026-12-02 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "IMMOBILE (GKI)": {},
  "IMPERIO (IMP)": {
@@ -537,7 +539,7 @@
  "NTCAPITAL (NTC)": {},
  "NTTSYSTEM (NTT)": {},
  "ODLEWNIE (ODL)": {
-  "long": false
+  "long": true
  },
  "ONDE (OND)": {},
  "ONEMORE (OML)": {
@@ -578,7 +580,7 @@
  },
  "PEKABEX (PBX)": {
   "last_long": "2026-11-27 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "PEKAO (PEO)": {},
