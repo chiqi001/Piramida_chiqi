@@ -478,7 +478,7 @@
  },
  "MEXPOLSKA (MEX)": {},
  "MFO (MFO)": {
-  "long": false
+  "long": true
  },
  "MILKILAND (MLK)": {
   "long": true
@@ -704,7 +704,7 @@
  "SKARBIEC (SKH)": {},
  "SKYLINE (SKL)": {
   "last_long": "2026-11-26 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "SNIEZKA (SKA)": {
