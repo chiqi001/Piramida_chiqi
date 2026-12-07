@@ -174,7 +174,7 @@
   "long": true
  },
  "CLNPHARMA (CLN)": {
-  "long": false
+  "long": true
  },
  "CLOUD (CLD)": {
   "long": true
@@ -292,7 +292,7 @@
  },
  "FON (FON)": {
   "last_long": "2026-12-01 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "FOODHUB (FHB)": {},
@@ -380,7 +380,7 @@
  "INTERCARS (CAR)": {},
  "INTROL (INL)": {
   "last_long": "2026-11-30 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "IPOPEMA (IPE)": {},
@@ -392,7 +392,11 @@
  "JSW (JSW)": {
   "long": true
  },
- "KCI (KCI)": {},
+ "KCI (KCI)": {
+  "last_long": "2026-12-07 00:00",
+  "long": false,
+  "tf": "D1"
+ },
  "KETY (KTY)": {
   "long": true
  },
@@ -536,7 +540,9 @@
   "long": true
  },
  "NOVAVISGR (NVG)": {
-  "long": true
+  "last_long": "2026-12-07 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "NTCAPITAL (NTC)": {},
  "NTTSYSTEM (NTT)": {},
@@ -684,7 +690,11 @@
  "SCPFL (SCP)": {
   "long": true
  },
- "SECOGROUP (SWG)": {},
+ "SECOGROUP (SWG)": {
+  "last_long": "2026-12-07 00:00",
+  "long": false,
+  "tf": "D1"
+ },
  "SEKO (SEK)": {
   "long": true
  },
@@ -749,7 +759,9 @@
   "long": true
  },
  "TESGAS (TSG)": {
-  "long": true
+  "last_long": "2026-12-07 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "TEXT (TXT)": {
   "long": true
@@ -814,7 +826,7 @@
  },
  "WITTCHEN (WTN)": {
   "last_long": "2026-12-01 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "WOODPCKR (WPR)": {
