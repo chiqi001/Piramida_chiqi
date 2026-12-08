@@ -283,7 +283,11 @@
  "FABRITY (FAB)": {
   "long": true
  },
- "FASING (FSG)": {},
+ "FASING (FSG)": {
+  "last_long": "2026-12-08 00:00",
+  "long": false,
+  "tf": "D1"
+ },
  "FEERUM (FEE)": {
   "long": true
  },
@@ -352,7 +356,7 @@
  },
  "IMCOMPANY (IMC)": {
   "last_long": "2026-12-02 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "IMMOBILE (GKI)": {},
@@ -430,6 +434,7 @@
  "LENTEX (LTX)": {
   "long": true
  },
+ "LESS (LGL)": {},
  "LIBET (LBT)": {},
  "LOKUM (LKD)": {},
  "LPP (LPP)": {
@@ -496,7 +501,9 @@
   "long": true
  },
  "MLSYSTEM (MLS)": {
-  "long": true
+  "last_long": "2026-12-08 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "MOBRUK (MBR)": {},
  "MODIVO (MDV)": {
@@ -598,6 +605,7 @@
  "PGE (PGE)": {
   "long": true
  },
+ "PGFGROUP (EGO)": {},
  "PHARMENA (PHR)": {
   "long": true
  },
@@ -707,7 +715,7 @@
  "SFINKS (SFS)": {},
  "SILVAIR-REGS (SVRS)": {
   "last_long": "2026-12-01 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "SIMFABRIC (SIM)": {},
