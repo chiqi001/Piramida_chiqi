@@ -80,7 +80,7 @@
  },
  "ASTARTA (AST)": {
   "last_long": "2026-12-03 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "ATAL (1AT)": {
@@ -90,7 +90,7 @@
   "long": true
  },
  "ATLANTAPL (ATP)": {
-  "long": false
+  "long": true
  },
  "ATMGRUPA (ATG)": {
   "long": true
@@ -109,7 +109,11 @@
  "BIGCHEESE (BCS)": {
   "long": true
  },
- "BIOCELTIX (BCX)": {},
+ "BIOCELTIX (BCX)": {
+  "last_long": "2026-12-09 00:00",
+  "long": false,
+  "tf": "D1"
+ },
  "BIOMAXIMA (BMX)": {
   "long": true
  },
@@ -552,7 +556,11 @@
   "tf": "D1"
  },
  "NTCAPITAL (NTC)": {},
- "NTTSYSTEM (NTT)": {},
+ "NTTSYSTEM (NTT)": {
+  "last_long": "2026-12-09 00:00",
+  "long": false,
+  "tf": "D1"
+ },
  "ODLEWNIE (ODL)": {
   "long": true
  },
@@ -646,7 +654,9 @@
  "PRAGMAINK (PRI)": {},
  "PROCHEM (PRM)": {},
  "PROTEKTOR (PRT)": {
-  "long": true
+  "last_long": "2026-12-09 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "PTWP (PTW)": {
   "long": true
@@ -750,7 +760,9 @@
  },
  "STAPORKOW (ZUK)": {},
  "SUNEX (SNX)": {
-  "long": true
+  "last_long": "2026-12-09 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "SYGNITY (SGN)": {
   "long": true
