@@ -107,7 +107,9 @@
   "long": true
  },
  "BIGCHEESE (BCS)": {
-  "long": true
+  "last_long": "2026-12-10 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "BIOCELTIX (BCX)": {
   "last_long": "2026-12-09 00:00",
@@ -315,7 +317,7 @@
  },
  "GENOMTEC (GMT)": {
   "last_long": "2026-12-01 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "GETIN (GTN)": {
