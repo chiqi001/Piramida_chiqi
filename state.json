@@ -113,7 +113,7 @@
  },
  "BIOCELTIX (BCX)": {
   "last_long": "2026-12-09 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "BIOMAXIMA (BMX)": {
@@ -554,7 +554,7 @@
  },
  "NOVAVISGR (NVG)": {
   "last_long": "2026-12-07 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "NTCAPITAL (NTC)": {},
@@ -625,7 +625,11 @@
  "PHOTON (PEN)": {
   "long": true
  },
- "PJPMAKRUM (PJP)": {},
+ "PJPMAKRUM (PJP)": {
+  "last_long": "2026-12-11 00:00",
+  "long": false,
+  "tf": "D1"
+ },
  "PKNORLEN (PKN)": {
   "long": true
  },
