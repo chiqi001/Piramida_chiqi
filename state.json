@@ -295,7 +295,9 @@
   "tf": "D1"
  },
  "FEERUM (FEE)": {
-  "long": true
+  "last_long": "2026-12-14 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "FERRO (FRO)": {
   "long": true
@@ -351,7 +353,9 @@
   "long": true
  },
  "HERKULES (HRS)": {
-  "long": true
+  "last_long": "2026-12-14 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "HUUUGE (HUG)": {},
  "HYDROTOR (HDR)": {
@@ -716,7 +720,7 @@
  },
  "SECOGROUP (SWG)": {
   "last_long": "2026-12-07 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "SEKO (SEK)": {
@@ -825,7 +829,7 @@
   "long": true
  },
  "VIRTUS (GVT)": {
-  "long": false
+  "long": true
  },
  "VIVID (VVD)": {
   "long": true
