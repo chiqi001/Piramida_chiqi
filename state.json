@@ -27,7 +27,9 @@
   "long": true
  },
  "ALIOR (ALR)": {
-  "long": true
+  "last_long": "2026-12-15 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "ALLEGRO (ALE)": {
   "long": true
@@ -151,7 +153,9 @@
   "long": false
  },
  "CAPITAL (BDF)": {
-  "long": true
+  "last_long": "2026-12-15 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "CAPITEA (CAP)": {
   "long": true
@@ -192,7 +196,7 @@
   "long": true
  },
  "COLUMBUS (CLC)": {
-  "long": false
+  "long": true
  },
  "COMP (CMP)": {},
  "COMPERIA (CPL)": {
@@ -291,7 +295,7 @@
  },
  "FASING (FSG)": {
   "last_long": "2026-12-08 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "FEERUM (FEE)": {
@@ -581,7 +585,9 @@
   "long": true
  },
  "OPTEAM (OPM)": {
-  "long": true
+  "last_long": "2026-12-15 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "ORANGEPL (OPL)": {
   "long": true
@@ -809,7 +815,9 @@
   "long": true
  },
  "ULMA (ULM)": {
-  "long": true
+  "last_long": "2026-12-15 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "ULTGAMES (ULG)": {},
  "UNIBEP (UNI)": {
