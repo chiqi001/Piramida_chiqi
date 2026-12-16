@@ -174,7 +174,7 @@
  },
  "CDRL (CDL)": {
   "last_long": "2026-11-26 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "CELTIC (CPD)": {
@@ -875,7 +875,9 @@
   "long": true
  },
  "XTPL (XTP)": {
-  "long": true
+  "last_long": "2026-12-16 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "YANOSIK (YAN)": {
   "long": true
