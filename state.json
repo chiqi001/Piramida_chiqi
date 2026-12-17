@@ -313,7 +313,9 @@
  },
  "FOODHUB (FHB)": {},
  "FORTE (FTE)": {
-  "long": true
+  "last_long": "2026-12-17 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "GAMEOPS (GOP)": {
   "long": true
@@ -449,7 +451,11 @@
   "long": true
  },
  "LESS (LGL)": {},
- "LIBET (LBT)": {},
+ "LIBET (LBT)": {
+  "last_long": "2026-12-17 00:00",
+  "long": false,
+  "tf": "D1"
+ },
  "LOKUM (LKD)": {},
  "LPP (LPP)": {
   "long": true
