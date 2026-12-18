@@ -1,6 +1,8 @@
 {
  "06MAGNA (06N)": {
-  "long": true
+  "last_long": "2026-12-18 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "11BIT (11B)": {
   "long": true
@@ -483,7 +485,11 @@
  "MAXCOM (MXC)": {
   "long": true
  },
- "MBANK (MBK)": {},
+ "MBANK (MBK)": {
+  "last_long": "2026-12-18 00:00",
+  "long": false,
+  "tf": "D1"
+ },
  "MCI (MCI)": {
   "long": true
  },
@@ -546,7 +552,11 @@
   "long": true,
   "tf": "D1"
  },
- "MOVIEGAMES (MOV)": {},
+ "MOVIEGAMES (MOV)": {
+  "last_long": "2026-12-18 00:00",
+  "long": false,
+  "tf": "D1"
+ },
  "MURAPOL (MUR)": {
   "long": true
  },
@@ -649,7 +659,11 @@
  "PKNORLEN (PKN)": {
   "long": true
  },
- "PKOBP (PKO)": {},
+ "PKOBP (PKO)": {
+  "last_long": "2026-12-18 00:00",
+  "long": false,
+  "tf": "D1"
+ },
  "PLAYWAY (PLW)": {
   "long": true
  },
@@ -668,7 +682,7 @@
   "long": true
  },
  "POLTREG (PTG)": {
-  "long": false
+  "long": true
  },
  "POLWAX (PWX)": {
   "long": true
