@@ -152,11 +152,11 @@
   "long": true
  },
  "BUMECH (BMC)": {
-  "long": false
+  "long": true
  },
  "CAPITAL (BDF)": {
   "last_long": "2026-12-15 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "CAPITEA (CAP)": {
@@ -455,7 +455,7 @@
  "LESS (LGL)": {},
  "LIBET (LBT)": {
   "last_long": "2026-12-17 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "LOKUM (LKD)": {},
@@ -653,7 +653,7 @@
  },
  "PJPMAKRUM (PJP)": {
   "last_long": "2026-12-11 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "PKNORLEN (PKN)": {
@@ -836,7 +836,7 @@
  },
  "ULMA (ULM)": {
   "last_long": "2026-12-15 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "ULTGAMES (ULG)": {},
