@@ -327,7 +327,9 @@
   "long": true
  },
  "GAMFACTOR (GIF)": {
-  "long": true
+  "last_long": "2026-12-23 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "GENOMTEC (GMT)": {
   "last_long": "2026-12-01 00:00",
@@ -420,7 +422,7 @@
  },
  "KCI (KCI)": {
   "last_long": "2026-12-07 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "KETY (KTY)": {
@@ -491,7 +493,7 @@
  },
  "MBANK (MBK)": {
   "last_long": "2026-12-18 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "MCI (MCI)": {
@@ -669,7 +671,7 @@
  },
  "PKOBP (PKO)": {
   "last_long": "2026-12-18 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "PLAYWAY (PLW)": {
@@ -706,7 +708,7 @@
   "long": true
  },
  "PURE (MQR)": {
-  "long": false
+  "long": true
  },
  "PZU (PZU)": {},
  "QNATECHNO (QNA)": {
