@@ -189,7 +189,7 @@
  },
  "CLNPHARMA (CLN)": {
   "last_long": "2026-12-22 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "CLOUD (CLD)": {
@@ -322,7 +322,7 @@
  "FOODHUB (FHB)": {},
  "FORTE (FTE)": {
   "last_long": "2026-12-17 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "GAMEOPS (GOP)": {
@@ -550,7 +550,7 @@
  },
  "MONNARI (MON)": {
   "last_long": "2026-12-21 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "MOSTALPLC (MSP)": {
@@ -614,7 +614,7 @@
  },
  "OPTEAM (OPM)": {
   "last_long": "2026-12-15 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "ORANGEPL (OPL)": {
@@ -634,7 +634,7 @@
  },
  "PATENTUS (PAT)": {
   "last_long": "2026-12-22 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "PCCROKITA (PCR)": {
@@ -686,7 +686,7 @@
  },
  "PMPG (PGM)": {
   "last_long": "2026-12-03 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "POLICE (PCE)": {
@@ -782,7 +782,7 @@
  },
  "SIMFABRIC (SIM)": {
   "last_long": "2026-12-21 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "SKARBIEC (SKH)": {},
@@ -817,7 +817,7 @@
  "STAPORKOW (ZUK)": {},
  "SUNEX (SNX)": {
   "last_long": "2026-12-09 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "SYGNITY (SGN)": {
@@ -840,7 +840,7 @@
  },
  "TESGAS (TSG)": {
   "last_long": "2026-12-07 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "TEXT (TXT)": {
