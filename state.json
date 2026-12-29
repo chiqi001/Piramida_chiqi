@@ -30,7 +30,7 @@
  },
  "ALIOR (ALR)": {
   "last_long": "2026-12-15 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "ALLEGRO (ALE)": {
@@ -196,7 +196,9 @@
   "long": true
  },
  "COALENERG (CLE)": {
-  "long": true
+  "last_long": "2026-12-28 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "COGNOR (COG)": {
   "long": true
@@ -348,7 +350,9 @@
   "long": true
  },
  "GRODNO (GRN)": {
-  "long": true
+  "last_long": "2026-12-28 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "GRUPAAZOTY (ATT)": {
   "long": true
@@ -562,7 +566,7 @@
  },
  "MOVIEGAMES (MOV)": {
   "last_long": "2026-12-18 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "MURAPOL (MUR)": {
@@ -592,7 +596,7 @@
  "NTCAPITAL (NTC)": {},
  "NTTSYSTEM (NTT)": {
   "last_long": "2026-12-09 00:00",
-  "long": false,
+  "long": true,
   "tf": "D1"
  },
  "ODLEWNIE (ODL)": {
@@ -712,7 +716,9 @@
  },
  "PZU (PZU)": {},
  "QNATECHNO (QNA)": {
-  "long": true
+  "last_long": "2026-12-28 00:00",
+  "long": false,
+  "tf": "D1"
  },
  "QUERCUS (QRS)": {},
  "RAINBOW (RBW)": {
@@ -824,7 +830,11 @@
  "TALEX (TLX)": {
   "long": true
  },
- "TARCZYNSKI (TAR)": {},
+ "TARCZYNSKI (TAR)": {
+  "last_long": "2026-12-28 00:00",
+  "long": false,
+  "tf": "D1"
+ },
  "TAURONPE (TPE)": {
   "long": true
  },
